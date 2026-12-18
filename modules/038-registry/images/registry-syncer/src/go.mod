@@ -4,7 +4,7 @@ go 1.25.0
 
 require (
 	github.com/deckhouse/deckhouse/go_lib/registry v0.0.0-00010101000000-000000000000
-	github.com/deckhouse/deckhouse/go_lib/registry/apis v0.0.0-00010101000000-000000000000
+	github.com/deckhouse/deckhouse/go_lib/registry/apis v0.0.0-20261218061052-32253a3feacb
 	github.com/google/go-containerregistry v0.21.7
 	github.com/prometheus/client_golang v1.23.2
 	github.com/robfig/cron/v3 v3.0.1
